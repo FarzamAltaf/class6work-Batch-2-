@@ -1,0 +1,15 @@
+.HeadingOne {
+  background-color: rgb(230, 230, 241);
+  color: rgb(96, 171, 236);
+  margin: 80px 90px 150px 140px;
+  padding: 40px;
+  border-radius: 30px;
+  border: 5px dotted salmon;
+}
+
+.HeadingOneColored {
+  background-color: aqua;
+  font-weight: 100;
+  text-align: end;
+  color: black;
+}
